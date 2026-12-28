@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171326">
+  <meta name="description" content="Alinyonok Studio — интерактивные сайты, программы и цифровые проекты на заказ.">
+  <title>Alinyonok Studio — мастерская цифровой магии</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Alinyonok Studio — главная">
+      <span class="brand-mark">✦</span><span>ALINYONOK <i>STUDIO</i></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="mainNav">
+      <a href="#home">Главная</a><a href="#works">Мои работы</a><a href="#order">Заказать сайт</a>
+      <a href="#about">О мастерской</a><button class="nav-admin" id="openAdmin">Мои заказы <span>⌑</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> НЕОБЫЧНЫЕ ИДЕИ · ЦИФРОВОЕ ВОЛШЕБСТВО</div>
+        <h1>Твоя идея.<br><em>Моё исполнение.</em></h1>
+        <p class="hero-text">Создаю интерактивные сайты, программы и цифровые проекты, в которых каждая деталь имеет значение.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#order">✧ Заказать проект</a><a class="text-link" href="#works">Исследовать работы <span>↘</span></a></div>
+        <div class="hero-note"><span class="spark">✧</span> Каждая работа создаётся с учётом твоих пожеланий</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="moon">✦</div>
+        <div class="hero-card">
+          <div class="card-top"><span>✧ STUDIO JOURNAL</span><span>№ 001</span></div>
+          <div class="book-symbol">✧</div>
+          <div class="hero-card-title">Ideas become<br><i>magic.</i></div>
+          <div class="card-bottom"><span>DESIGNED WITH CARE</span><span>✦ ✦ ✦</span></div>
+        </div>
+        <span class="float f1">✧</span><span class="float f2">✦</span><span class="float f3">✧</span>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="section-heading"><div><div class="eyebrow">ПОРТФОЛИО</div><h2>Мои <em>проекты</em></h2></div><p>Небольшая коллекция миров, которые уже можно открыть и исследовать.</p></div>
+      <div class="works-grid">
+        <article class="work-card">
+          <a class="preview" href="https://alinyonok2745qaz.github.io/Practis-on-brooth/" target="_blank" rel="noopener"><iframe title="Предпросмотр школы полётов" src="https://alinyonok2745qaz.github.io/Practis-on-brooth/" loading="lazy" tabindex="-1"></iframe><span class="preview-open">Открыть проект ↗</span></a>
+          <div class="work-info"><span class="work-number">01 / ИНТЕРАКТИВНАЯ ПРАКТИКА</span><h3>Школа полётов на метле</h3><p>Тренировочные манёвры и полёты над долиной Хогвартса.</p></div>
+        </article>
+        <article class="work-card">
+          <a class="preview" href="https://alinyonok2745qaz.github.io/Lavka-Ollivandera/" target="_blank" rel="noopener"><iframe title="Предпросмотр лавки Олливандера" src="https://alinyonok2745qaz.github.io/Lavka-Ollivandera/" loading="lazy" tabindex="-1"></iframe><span class="preview-open">Открыть проект ↗</span></a>
+          <div class="work-info"><span class="work-number">02 / ИНТЕРАКТИВНЫЙ ТЕСТ</span><h3>Лавка Олливандера</h3><p>Путешествие по вопросам, чтобы найти свою волшебную палочку.</p></div>
+        </article>
+        <article class="work-card">
+          <a class="preview" href="https://alinyonok2745qaz.github.io/Astronomy_WoM/" target="_blank" rel="noopener"><iframe title="Предпросмотр астрономии" src="https://alinyonok2745qaz.github.io/Astronomy_WoM/" loading="lazy" tabindex="-1"></iframe><span class="preview-open">Открыть проект ↗</span></a>
+          <div class="work-info"><span class="work-number">03 / ОБУЧАЮЩИЙ ПРОЕКТ</span><h3>Астрономическая башня</h3><p>Интерактивное знакомство с небесными телами и созвездиями.</p></div>
+        </article>
+        <article class="work-card">
+          <a class="preview" href="https://alinyonok2745qaz.github.io/Herbology-practis-WoM/" target="_blank" rel="noopener"><iframe title="Предпросмотр теплиц" src="https://alinyonok2745qaz.github.io/Herbology-practis-WoM/" loading="lazy" tabindex="-1"></iframe><span class="preview-open">Открыть проект ↗</span></a>
+          <div class="work-info"><span class="work-number">04 / ИГРОВАЯ ПРАКТИКА</span><h3>Теплицы Хогвартса</h3><p>Учебные теплицы, каталог растений и задания по травологии.</p></div>
+        </article>
+        <article class="work-card">
+          <a class="preview" href="https://alinyonok2745qaz.github.io/Charms-practis-WoM/" target="_blank" rel="noopener"><iframe title="Предпросмотр книги чар" src="https://alinyonok2745qaz.github.io/Charms-practis-WoM/" loading="lazy" tabindex="-1"></iframe><span class="preview-open">Открыть проект ↗</span></a>
+          <div class="work-info"><span class="work-number">05 / ИНТЕРАКТИВНЫЙ УЧЕБНИК</span><h3>Книга заклинаний</h3><p>Каталог чар, поиск и интерактивное изучение заклинаний.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section section" id="order">
+      <div class="section-heading"><div><div class="eyebrow">ТВОЯ ИДЕЯ НАЧИНАЕТСЯ ЗДЕСЬ</div><h2>Оформить <em>заказ</em></h2></div><p>Расскажи, что хочешь получить. Чем подробнее пожелания, тем точнее получится результат.</p></div>
+      <form id="orderForm" class="order-form">
+        <div class="form-step"><span class="step-num">01</span><div><h3>Выбери направление</h3><p>Сначала определимся с темой и видом проекта.</p></div></div>
+        <label class="field-label" for="themeSearch">Тема проекта <b>*</b></label>
+        <div class="search-wrap"><span>⌕</span><input id="themeSearch" type="search" placeholder="Например: Гарри Поттер, космос, магазин..."><button type="button" id="clearTheme" aria-label="Очистить поиск">×</button></div>
+        <div class="theme-tools"><span id="themeCount">Темы каталога</span><select id="themeCategory" aria-label="Категория тем"><option value="all">Все категории</option></select></div>
+        <div class="theme-grid" id="themeGrid"></div>
+        <input type="hidden" id="selectedTheme" required>
+        <label class="field-label" for="customTheme">Не нашёл подходящую тему? Напиши свою</label>
+        <input id="customTheme" class="input" maxlength="100" placeholder="Своя тема (необязательно)">
+        <div class="form-grid">
+          <div><label class="field-label" for="workType">Тип работы <b>*</b></label><select id="workType" class="input" required><option value="">Выбери тип работы</option><option>Поздравительная открытка</option><option>Рабочая программа</option><option>База данных</option><option>Программа с базой данных</option><option value="Другое">Другое</option></select><div id="otherWorkWrap" hidden style="margin-top:12px"><label class="field-label" for="otherWorkDescription">Опиши, какая именно работа тебе нужна <b>*</b></label><textarea id="otherWorkDescription" class="input textarea" rows="3" maxlength="1500" placeholder="Например: интерактивная карта, Telegram-бот, система учёта..."></textarea></div></div>
+          <div><label class="field-label" for="recipientAge">Возраст получателя <b>*</b></label><input id="recipientAge" class="input" type="number" min="1" max="120" placeholder="Например: 18" required></div>
+        </div>
+        <label class="field-label" for="wishes">Пожелания к работе <b>*</b></label>
+        <textarea id="wishes" class="input textarea" rows="5" maxlength="5000" placeholder="Опиши, что именно должно быть в работе, какие цвета, функции, надписи, разделы и детали ты хочешь..." required></textarea>
+        <div class="form-step contact-step"><span class="step-num">02</span><div><h3>Контактная информация</h3><p>Проверь данные: по ним можно будет связаться по поводу заказа.</p></div></div>
+        <div class="form-grid">
+          <div><label class="field-label" for="customerEmail">Электронная почта <b>*</b></label><input id="customerEmail" class="input" type="email" maxlength="254" placeholder="name@example.com" required></div>
+          <div><label class="field-label" for="customerPhone">Номер телефона <b>*</b></label><input id="customerPhone" class="input" type="tel" maxlength="30" placeholder="+7 ..." required></div>
+        </div>
+        <label class="field-label" for="customerTikTok">TikTok username <b>*</b></label><input id="customerTikTok" class="input" maxlength="50" placeholder="@username" required>
+        <label class="consent"><input id="privacyConsent" type="checkbox" required><span>Я подтверждаю, что имею право передать указанные контактные данные, и согласен(на) на их использование только для связи по этому заказу. <b>*</b></span></label>
+        <p class="privacy-hint">Не указывай пароли, документы, домашний адрес или другие лишние личные сведения. Если тебе нет 18 лет, попроси родителя или опекуна помочь с отправкой заявки.</p>
+        <button class="btn btn-gold submit-btn" type="submit" id="submitOrder">Отправить заказ <span>↗</span></button>
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-panel"><div class="about-star">✧</div><div><div class="eyebrow">ALINYONOK STUDIO</div><h2>Технологии могут быть <em>волшебными.</em></h2><p>Здесь встречаются фантазия, дизайн и программирование. От маленькой открытки до интерактивной системы — у каждой идеи есть шанс стать проектом.</p><a class="btn btn-outline" href="#order">Расскажи о своей идее</a></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span><span>ALINYONOK <i>STUDIO</i></span></a><span>© <span id="year"></span> · Создано с фантазией</span><a href="#home">Наверх ↑</a></footer>
+
+  <div class="modal" id="adminModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="1"></div>
+    <section class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="modal-close" id="closeAdmin" aria-label="Закрыть">×</button>
+      <div id="adminLoginView">
+        <div class="eyebrow">ЗАКРЫТЫЙ РАЗДЕЛ</div><h2 id="adminTitle">Мои <em>заказы</em></h2>
+        <p class="muted">Введи свой пароль администратора, чтобы просматривать заявки.</p>
+        <form id="loginForm"><label class="field-label" for="adminPassword">Пароль администратора</label><input class="input" id="adminPassword" type="password" autocomplete="current-password" required><button class="btn btn-gold submit-btn">Войти</button><div class="form-message" id="loginMessage"></div></form>
+      </div>
+      <div id="adminOrdersView" hidden>
+        <div class="admin-head"><div><div class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div><h2>Входящие <em>заказы</em></h2></div><button class="btn btn-outline btn-small" id="logoutAdmin">Выйти</button></div>
+        <div class="admin-toolbar"><span id="ordersTotal">Загрузка...</span><button class="btn btn-outline btn-small" id="refreshOrders">Обновить ↻</button></div>
+        <div id="ordersList" class="orders-list"></div>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
